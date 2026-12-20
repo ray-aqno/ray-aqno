@@ -4,15 +4,24 @@
 
 My foundation is agentic systems: AI that gets real work done, not just answers. I'm drawn
 to the parts most people skip, and I'd rather build something people trust than something
-that only demos well. That's what I did at NaviStone, a Series B startup, as an AI Engineering & 
-innovation intern. 
+that only demos well. That's what I did at NaviStone, a Series B startup, as an AI Engineering Intern.
 
-Outside of code, I built a Venture Studio that helped 11 high schoolers launch their own startups, 
-and created a $30,000 music production lab to empower 50+ students to create and develop in 
-computer music. My initial introduction to AI agents was trying to build an agentic system 
-for our students. A Duolingo for music producers, if you will. 
+I also like the human side of building: running programs for founders, competing in sales,
+and getting a student car to race day.
 
 <br clear="left"/>
+
+### Outside the code
+
+- **Exec Board, SEED**: Marquette's startup incubator.
+- **Exec Board, StartGate**: a Milwaukee tech hub.
+- **Venture Studio**: built a studio that helped 11 high schoolers launch their own startups.
+- **Music production lab**: created a $30,000 lab that let 50+ students create and develop in
+  computer music. It was also my first attempt at an agentic system: a Duolingo for music
+  producers.
+- **Competitive sales**: member of Marquette's competitive sales team.
+- **Marquette Eagle Racing**: electromechanical engineer.
+- **ML research**: Computational Combustion Lab, Marquette University (details below).
 
 ### Research
 
@@ -32,21 +41,19 @@ Mask R-CNN segmentation pipeline.
 
 Stack: Python, PyTorch, TensorFlow, OpenCV, CUDA
 
-Here are my most recent projects in AI, ML, and multi-agent systems: 
+### What I'm building now (agents)
 
+- 🏭 **[Anville](https://github.com/ray-aqno/Anville)**: an agent that closes the loop between
+  engineers and the shop floor. It reviews CAD parts for manufacturability, computes setups and
+  tool reach from the real geometry instead of letting a model guess, and proposes fixes on a
+  branch. Built at Meta's 2026 Global AI Developer Hackathon.
+- 🧪 **[Farabi](https://github.com/ray-aqno/farabi)**: a micro-lab for local frontier
+  intelligence. It modifies an open-weights model at the component level and tunes it to act
+  as an agent, measuring every claimed win against a baseline on one consumer GPU (RTX 5070,
+  8 GB).
 - 🏛️ **[Toto-Wolff](https://github.com/ray-aqno/Toto-Wolff)**: persistent governance for
   Claude Code. A council of scouts, analysts, and a chairman reviews each architectural
   decision and writes it to a durable record, so later sessions inherit the ruling instead
   of arguing it again.
-- 🏀 **[BallR](https://github.com/ray-aqno/BallR)**: Full AI/ML platform for college basketball, transforming raw play-by-play data into playmaking intelligence for coaching staff through GPU-accelerated feature engineering, Bayesian team ratings, and MILP optimization for lineups. 
-- 📈 **[crescent-quant-agent](https://github.com/ray-aqno/crescent-quant-agent)**: an ethical
-  trading system where a compliance check blocks every trade until it passes. Agents talk
-  over a Kafka event bus, pull their rules with RAG, and train against a simulator. A person
-  approves the final trades from a review dashboard.
-- 🧠 **[mental-health-database](https://github.com/ray-aqno/mental-health-database)**: a
-  searchable map of mental health resources across Midwest colleges, aimed at incoming
-  freshmen. I scraped the listings with Scrapy, built the app in ASP.NET Core, and shipped
-  it to my graduating class of about 900 seniors.
-  **[Live app →](https://mental-health-database.onrender.com)**
 
 Interested in working together? --> rayyan.aquino@marquette.edu
